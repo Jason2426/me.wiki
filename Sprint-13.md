@@ -7,9 +7,9 @@
 # Logboek 📘 
 
 ### Week 1 
-Maandag hebben we als groepje het TeamCanvas bord ingevuld in Miro om meer duidelijkheid te krijgen over onze gezamenlijke en persoonlijke doelen, kennis gemaakt met elkaar en daarnaast een weekplanning gemaakt om samen verder te werken op school.
+**Maandag** hebben we als groepje het TeamCanvas bord ingevuld in Miro om meer duidelijkheid te krijgen over onze gezamenlijke en persoonlijke doelen, kennis gemaakt met elkaar en daarnaast een weekplanning gemaakt om samen verder te werken op school.
 
-Dinsdag, Project setup (svelte.kit), Db connectie gemaakt en alvast gebrainstormd en ideeen opgedaan voor het ontwerp.
+**Dinsdag** heb ik het projectboard aangemaakt en alvast taken op het bord gezet zoals schetsen, testen etc.. (Nog niet verdeeld). Project setup (svelte.kit), Db connectie gemaakt en alvast gebrainstormd en ideeen opgedaan voor het ontwerp.
 
 Woensdag geschetst en design concreet gemaak. Donderdag:
 
