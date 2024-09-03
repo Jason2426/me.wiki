@@ -7,6 +7,7 @@
 # Logboek 
 
 ### Week 1 
+Maandag, Miro bord ingevuld en kennis gemaakt met groepje. Dinsdag, Project setup (svelte.kit), Db connectie gemaakt en alvast gebrainstormd en ideeen opgedaan voor het ontwerp. Woensdag geschetst en design concreet gemaak. Donderdag:
 
 ### Week 2 
 
