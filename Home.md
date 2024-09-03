@@ -1,2 +1,2 @@
-# [Sprint 13 Recap]()
+# [Sprint 13 recap]()
 
