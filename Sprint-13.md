@@ -9,9 +9,9 @@
 ### Week 1 
 **Maandag** hebben we als groepje het TeamCanvas bord ingevuld in Miro om meer duidelijkheid te krijgen over onze gezamenlijke en persoonlijke doelen, kennis gemaakt met elkaar en daarnaast een weekplanning gemaakt om samen verder te werken op school.
 
-**Dinsdag** heb ik het projectboard aangemaakt en alvast taken op het bord gezet zoals schetsen, testen etc.. (Nog niet verdeeld). Project setup (svelte.kit), Db connectie gemaakt en alvast gebrainstormd en ideeen opgedaan voor het ontwerp.
+**Dinsdag** heb ik het projectboard aangemaakt (link-to-projectboard) en alvast taken op het bord gezet zoals schetsen, testen etc.. (Nog niet verdeeld). Project setup (svelte.kit), Db connectie gemaakt en alvast gebrainstormd en ideeen opgedaan voor het ontwerp. (reference-issue-brainstorm)
 
-Woensdag geschetst en design concreet gemaakt, 3dingen die ik heb geleerd vandaag 
+**Woensdag** hebben Ellenoor en ik ideeschetsen en breakdownschetsen (reference-issue-schetsen) gemaakt voor het design en daarna heeft Daan het geprobeerd uit te werken in Figma (reference-issue-design). We hebben als groepje het projectboard nog even aangevuld en het design daarna opgesplitst in taken en die ik verdeeld onder elkaar (reference-issue-takenverdeling). Ook hebben we nog afspraken gemaakt over hoe we te werk gaan met branches en components, het werken met branches heeft Christopher aan iedereen uitgelegd en over het werken met components heb ik aan iedereen uitgelegd met voorbeelden. 
 
 Donderdag:
 
