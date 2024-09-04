@@ -13,6 +13,8 @@
 
 **Woensdag** hebben Ellenoor en ik ideeschetsen en breakdownschetsen (reference-issue-schetsen) gemaakt voor het design en daarna heeft Daan het geprobeerd uit te werken in Figma (reference-issue-design). We hebben als groepje het projectboard nog even aangevuld en het design daarna opgesplitst in taken en die ik verdeeld onder elkaar (reference-issue-takenverdeling). Ook hebben we nog afspraken gemaakt over hoe we te werk gaan met branches en components, het werken met branches heeft Christopher aan iedereen uitgelegd en over het werken met components heb ik aan iedereen uitgelegd met voorbeelden. 
 
+3 Dingen die ik vandaag heb geleerd : Wat Svelte en Svelte.kit nou precies inhouden en waarom Svelte.kit vaak de voorkeur heeft over reactjs. Dat er vaak bij components gelijk styling erboven word gezet 
+
 Donderdag:
 
 ### Week 2 
