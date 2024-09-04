@@ -11,7 +11,9 @@
 
 **Dinsdag** heb ik het projectboard aangemaakt en alvast taken op het bord gezet zoals schetsen, testen etc.. (Nog niet verdeeld). Project setup (svelte.kit), Db connectie gemaakt en alvast gebrainstormd en ideeen opgedaan voor het ontwerp.
 
-Woensdag geschetst en design concreet gemaak. Donderdag:
+Woensdag geschetst en design concreet gemaakt, 3dingen die ik heb geleerd vandaag 
+
+Donderdag:
 
 ### Week 2 
 
