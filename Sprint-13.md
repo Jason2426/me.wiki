@@ -13,9 +13,13 @@
 
 - **Woensdag** hebben Ellenoor en ik [ideeschetsen en breakdownschetsen](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=78404142) gemaakt voor het design en daarna hebben Daan en ik het geprobeerd uit te werken in [Figma](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=78404704). We hebben als groepje het projectboard nog even aangevuld en het design daarna opgesplitst in taken en die verdeeld onder elkaar. Ook hebben we nog afspraken gemaakt over hoe we te werk gaan met branches en components, het werken met branches heeft Christopher aan iedereen uitgelegd en over het maken van components heb ik aan iedereen uitgelegd met voorbeelden van mijn werk. 
 
-3 Dingen die ik vandaag heb geleerd : Wat Svelte en Svelte.kit nou precies inhouden en waarom Svelte.kit vaak de voorkeur heeft over reactjs. Dat er vaak bij components gelijk styling erboven word gezet 
+3 dingen die ik vandaag heb geleerd : Wat Svelte en Svelte.kit nou precies inhouden en waarom Svelte.kit vaak de voorkeur heeft over react.js Dat er vaak bij components gelijk styling erboven word gezet 
 
-Donderdag:
+- **Donderdag** heb ik de toegewezen issue (Landingspage bouwen) met Daan besproken en delen/components aan elkaar verdeeld. Nadat we dit gedaan hadden heb ik Daan een voorbeeld laten zien voor onze site door het logo component samen te bouwen. Na dit gedaan te hebben heb ik weer ge co-teached bij CMD en de les ging dit keer over het gebruik van grids. Aan het einde van de middag heb ik de hamburger menu gemaakt met het gebruik van ``class: directive`` in svelte.kit. 
+
+3 dingen die ik vandaag heb geleerd : Het gebruiken van de class: directive feature in svelte.kit voor het managen van UI states, 
+
+- **Vrijdag** ...
 
 ### Week 2 
 
