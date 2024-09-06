@@ -1,3 +1,10 @@
+# Inhoudsopgave 
+### [Leervragen](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13/_edit#leervragen-)
+> 3 Leervragen (Persoonlijke doelen) voor de sprint 
+### [Logboek Week 1-3](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13/_edit#logboek-)
+> 
+### [3]()
+
 # Leervragen ❔ 
 
 - Hoe ik mijn tijd zo goed/effectief mogelijk in kan plannen en zoveel mogelijk gedaan krijg in korte tijd.
