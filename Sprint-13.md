@@ -1,15 +1,21 @@
 # Inhoudsopgave 
-### [Leervragen](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13#leervragen-)
+## [Leervragen](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13#leervragen-)
 > 3 Leervragen (Persoonlijke doelen) voor de sprint 
-### [Logboek Week 1-3](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13/_edit#logboek-)
-> 
-### [3]()
+## [Logboek Week 1-3](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13#logboek-)
+> Logboek waar ik bijhoud wat ik de dag heb gedaan en geleerd. 
+- ### [Week 1]()
+- ### [Week 2]()
+- ### [Week 3]()
+
+***
 
 # Leervragen ❔ 
 
 - Hoe ik mijn tijd zo goed/effectief mogelijk in kan plannen en zoveel mogelijk gedaan krijg in korte tijd.
 - Hoe en op welke manier ik zelf zoveel mogelijk kan leren ookal zit ik in een groepsproject. (Niet dat dit tegenwerkt)
 - Aan het einde van de sprint wil ik graag weten hoe ik svelte.kit nog effectiever kan gebruiken voor het maken van schaalbare webapplicaties. 
+
+***
 
 # Logboek 📘 
 
@@ -40,8 +46,6 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 - [Safae-e issue](https://github.com/Safae-e/your-tribe-profile-card/issues/5)
 - [Brancovanbeek - issue](https://github.com/Brancovanbeek/your-tribe-profile-card/issues/7)
 - [Lutrian-1 issue](https://github.com/Lutrian1/your-tribe-profile-card---Luuk/issues/6)
-
-*** 
 
 ## [Week 2]()
 
