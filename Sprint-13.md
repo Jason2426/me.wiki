@@ -17,10 +17,13 @@
 
 - **Donderdag** heb ik de toegewezen issue (Landingspage bouwen) met Daan besproken en delen/components aan elkaar verdeeld. Nadat we dit gedaan hadden heb ik Daan een voorbeeld laten zien voor onze site door het logo component samen te bouwen. Na dit gedaan te hebben heb ik weer ge co-teached bij CMD en de les ging dit keer over het gebruik van grids. Aan het einde van de middag heb ik de hamburger menu gemaakt met het gebruik van ``class: directive`` in svelte.kit. 
 
-3 dingen die ik vandaag heb geleerd : Het gebruiken van de class: directive feature in svelte.kit voor het managen van UI states, 
+3 dingen die ik vandaag heb geleerd : Het gebruiken van de class: directive feature in svelte.kit voor het managen van UI states, dat de components folder meestal in de $lib folder word gezet.  
 
-- **Vrijdag** Issues geschreven voor eerstejaars op html van hun profile-card
-  [Safae-e issue](https://github.com/Safae-e/your-tribe-profile-card/issues/5), [Brancovanbeek - issue](https://github.com/Brancovanbeek/your-tribe-profile-card/issues/7) , [Lutrian-1 issue](https://github.com/Lutrian1/your-tribe-profile-card---Luuk/issues/6)
+- **Vrijdag** hebben we issues geschreven voor eerstejaars op de html van hun profile-card en daarnaast ook feedback gegeven over het design op papier. Daarna was de opdracht om ons ontwerp/site te laten zien aan andere squads en ook verteld hoe we te werk zijn gegaan met components. Ook heb ik Charley gevraagd hoe zij zou brainstormen/ideeen op zou doen voor het ontwerpen van een portfolio en dit heb ik genoteerd : Divergeren, Convergeren/Structureren en dan herhalen indien nodig. Bekijk hier het proces voor het ontwerp [Figma / Brainstorm page](https://www.figma.com/design/rv8U6EdTpcgnA1ZgzjwPHC/Portfolio-%2F-Design?node-id=1-2&t=V8YharmDatHc8ZVh-1) 
+
+
+[Safae-e issue](https://github.com/Safae-e/your-tribe-profile-card/issues/5), [Brancovanbeek - issue](https://github.com/Brancovanbeek/your-tribe-profile-card/issues/7) , [Lutrian-1 issue](https://github.com/Lutrian1/your-tribe-profile-card---Luuk/issues/6)
+
 ### Week 2 
 
 ### Week 3 
