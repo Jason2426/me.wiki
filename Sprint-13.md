@@ -6,24 +6,36 @@
 
 # Logboek 📘 
 
-### Week 1 
-- **Maandag** hebben we als groepje het [TeamCanvas bord](https://miro.com/welcomeonboard/YzV1TzZnYXNCNUhGZzZOR0ptQVg0WE5Pcmo0VndxdmJ3am1wTWZCSm5KMFE3TnMxTHBQMG4yN2pGanNsNEdJN3wzNDU4NzY0NTYzNTk4MzQxNDcwfDI=?share_link_id=178774078057) ingevuld in Miro om meer duidelijkheid te krijgen over onze gezamenlijke en persoonlijke doelen, kennis gemaakt met elkaar en daarnaast een weekplanning in Google Agenda gemaakt om samen verder te werken op school.
+## [Week 1]()
 
-- **Dinsdag** heb ik het [projectboard](https://github.com/users/Jason2426/projects/8/views/1) aangemaakt en alvast taken op het bord gezet zoals schetsen, testen etc.. (Nog niet verdeeld). Ik heb ook geprobeerd om de svelte.kit installatie te doen maar die was niet goed gedaan omdat ik ook typescript had toegevoegd wat verkeerd was om met Directus te werken. 
+### Maandag 
+hebben we als groepje het [TeamCanvas bord](https://miro.com/welcomeonboard/YzV1TzZnYXNCNUhGZzZOR0ptQVg0WE5Pcmo0VndxdmJ3am1wTWZCSm5KMFE3TnMxTHBQMG4yN2pGanNsNEdJN3wzNDU4NzY0NTYzNTk4MzQxNDcwfDI=?share_link_id=178774078057) ingevuld in Miro om meer duidelijkheid te krijgen over onze gezamenlijke en persoonlijke doelen, kennis gemaakt met elkaar en daarnaast een weekplanning in Google Agenda gemaakt om samen verder te werken op school.
 
-- **Woensdag** hebben Ellenoor en ik [ideeschetsen en breakdownschetsen](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=78404142) gemaakt voor het design en daarna hebben Daan en ik het geprobeerd uit te werken in [Figma](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=78404704). We hebben als groepje het projectboard nog even aangevuld en het design daarna opgesplitst in taken en die verdeeld onder elkaar. Ook hebben we nog afspraken gemaakt over hoe we te werk gaan met branches en components, het werken met branches heeft Christopher aan iedereen uitgelegd en over het maken van components heb ik aan iedereen uitgelegd met voorbeelden van mijn werk. 
+### Dinsdag
+heb ik het [projectboard](https://github.com/users/Jason2426/projects/8/views/1) aangemaakt en alvast taken op het bord gezet zoals schetsen, testen etc.. (Nog niet verdeeld). Ik heb ook geprobeerd om de svelte.kit installatie te doen maar die was niet goed gedaan omdat ik ook typescript had toegevoegd wat verkeerd was om met Directus te werken. 
+
+### Woensdag
+hebben Ellenoor en ik [ideeschetsen en breakdownschetsen](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=78404142) gemaakt voor het design en daarna hebben Daan en ik het geprobeerd uit te werken in [Figma](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=78404704). We hebben als groepje het projectboard nog even aangevuld en het design daarna opgesplitst in taken en die verdeeld onder elkaar. Ook hebben we nog afspraken gemaakt over hoe we te werk gaan met branches en components, het werken met branches heeft Christopher aan iedereen uitgelegd en over het maken van components heb ik aan iedereen uitgelegd met voorbeelden van mijn werk. 
 
 3 dingen die ik vandaag heb geleerd : Wat Svelte en Svelte.kit nou precies inhouden en waarom Svelte.kit vaak de voorkeur heeft over react.js Dat er vaak bij components gelijk styling erboven word gezet 
 
-- **Donderdag** heb ik de toegewezen issue (Landingspage bouwen) met Daan besproken en delen/components aan elkaar verdeeld. Nadat we dit gedaan hadden heb ik Daan een voorbeeld laten zien voor onze site door het logo component samen te bouwen. Na dit gedaan te hebben heb ik weer ge co-teached bij CMD en de les ging dit keer over het gebruik van grids. Aan het einde van de middag heb ik de hamburger menu gemaakt met het gebruik van ``class: directive`` in svelte.kit. 
+### Donderdag
+heb ik de toegewezen issue (Landingspage bouwen) met Daan besproken en delen/components aan elkaar verdeeld. Nadat we dit gedaan hadden heb ik Daan een voorbeeld laten zien voor onze site door het logo component samen te bouwen. Na dit gedaan te hebben heb ik weer ge co-teached bij CMD en de les ging dit keer over het gebruik van grids. Aan het einde van de middag heb ik de hamburger menu gemaakt met het gebruik van ``class: directive`` in svelte.kit. 
 
 3 dingen die ik vandaag heb geleerd : Het gebruiken van de class: directive feature in svelte.kit voor het managen van UI states, dat de components folder meestal in de $lib folder word gezet.  
 
-- **Vrijdag** hebben we issues geschreven voor eerstejaars op de html van hun profile-card en daarnaast ook feedback gegeven over het design op papier. Daarna was de opdracht om ons ontwerp/site te laten zien aan andere squads en ook verteld hoe we te werk zijn gegaan met components. Ook heb ik Charley gevraagd hoe zij zou brainstormen/ideeen op zou doen voor het ontwerpen van een portfolio en dit heb ik genoteerd : Divergeren, Convergeren/Structureren en dan herhalen indien nodig. Bekijk hier het proces voor het ontwerp [Figma / Brainstorm page](https://www.figma.com/design/rv8U6EdTpcgnA1ZgzjwPHC/Portfolio-%2F-Design?node-id=1-2&t=V8YharmDatHc8ZVh-1) 
+### Vrijdag
 
+hebben we issues geschreven voor eerstejaars op de html van hun profile-card en daarnaast ook feedback gegeven over het design op papier. Daarna was de opdracht om ons ontwerp/site te laten zien aan andere squads en ook verteld hoe we te werk zijn gegaan met components. Ook heb ik Charley gevraagd hoe zij zou brainstormen/ideeen op zou doen voor het ontwerpen van een portfolio en dit heb ik genoteerd : Divergeren, Convergeren/Structureren en dan herhalen indien nodig. Bekijk hier het proces voor het ontwerp [Figma - Brainstorm/ideeen page](https://www.figma.com/design/rv8U6EdTpcgnA1ZgzjwPHC/Portfolio-%2F-Design?node-id=1-2&t=V8YharmDatHc8ZVh-1) 
 
-[Safae-e issue](https://github.com/Safae-e/your-tribe-profile-card/issues/5), [Brancovanbeek - issue](https://github.com/Brancovanbeek/your-tribe-profile-card/issues/7) , [Lutrian-1 issue](https://github.com/Lutrian1/your-tribe-profile-card---Luuk/issues/6)
+Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML : 
 
-### Week 2 
+- [Safae-e issue](https://github.com/Safae-e/your-tribe-profile-card/issues/5)
+- [Brancovanbeek - issue](https://github.com/Brancovanbeek/your-tribe-profile-card/issues/7)
+- [Lutrian-1 issue](https://github.com/Lutrian1/your-tribe-profile-card---Luuk/issues/6)
 
-### Week 3 
+*** 
+
+## [Week 2]()
+
+## [Week 3]()
