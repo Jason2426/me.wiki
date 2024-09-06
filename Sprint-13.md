@@ -19,7 +19,7 @@
 
 3 dingen die ik vandaag heb geleerd : Het gebruiken van de class: directive feature in svelte.kit voor het managen van UI states, 
 
-- **Vrijdag** Issues geschreven voor eerstejaars [Safae-e issue](https://github.com/Safae-e/your-tribe-profile-card/issues/5)
+- **Vrijdag** Issues geschreven voor eerstejaars [Safae-e issue](https://github.com/Safae-e/your-tribe-profile-card/issues/5) [Brancovanbeek - issue](https://github.com/Brancovanbeek/your-tribe-profile-card/issues/6)
 
 
 ### Week 2 
