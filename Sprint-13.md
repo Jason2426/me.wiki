@@ -53,7 +53,7 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 
 ### Maandag 
 
-Workshop Kill Your Darlings, Samen met team gebrainstormt en ideeen opgedaan in [Figma](https://www.figma.com/design/krL4Tci4DLbloyYjIktS03/Team-3?node-id=16-37&t=1BVNak9CIitpHdsq-1) hebben we allemaal voorbeelden verzameld 
+Workshop Kill Your Darlings, samen met team gebrainstormt en ideeen opgedaan in [Figma / Brainstorm moodboard](https://www.figma.com/design/krL4Tci4DLbloyYjIktS03/Team-3?node-id=16-37&t=1BVNak9CIitpHdsq-1) hebben we allemaal voorbeelden verzameld. Daarna hebben we individueel allemaal een idee geschetst en het uitgewerkt in [Figma / Squadpage design](https://www.figma.com/design/NjGdu6bdTxQOX81zKFobvL/Squadpage-%2F-Team-3?node-id=0-3&t=5SLsGx3XBIRhBGdd-1). 
 
 
 
