@@ -1,5 +1,7 @@
-# Inhoudsopgave 
-## [Leervragen](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13#leervragen-)
+# Learning Journal 
+##  Inhoudsopgave 
+
+# [Leervragen](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13#leervragen-)
 > 3 Leervragen (Persoonlijke doelen) voor de sprint 
 ## [Logboek Week 1-3](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13#logboek-)
 > Logboek waar ik bijhoud wat ik de dag heb gedaan en geleerd. 
