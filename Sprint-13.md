@@ -53,6 +53,8 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 
 ### Maandag 
 
+Workshop Kill Your Darlings, Samen met team gebrainstormt en ideeen opgedaan in [Figma](https://www.figma.com/design/krL4Tci4DLbloyYjIktS03/Team-3?node-id=16-37&t=1BVNak9CIitpHdsq-1) hebben we allemaal voorbeelden verzameld 
+
 
 
 ## [Week 3]()
