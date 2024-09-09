@@ -51,4 +51,8 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 
 ## [Week 2]()
 
+### Maandag 
+
+
+
 ## [Week 3]()
