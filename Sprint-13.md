@@ -57,7 +57,7 @@ Workshop Kill Your Darlings, samen met team gebrainstormt en ideeen opgedaan in 
 
 ### Dinsdag 
 
-Overleg gehad met groepje over welk design we willen gaan bouwen en mijn eigen design erna nog geperfectioneerd. Daarnaast heb ik ideeen opgedaan voor mijn visitekaartje en uiteindelijk wat dingen uitgewerkt in [Figma / Visitekaart on Mobile](https://www.figma.com/design/rv8U6EdTpcgnA1ZgzjwPHC/Portfolio-%26-Profile-Card-%2F-Design?node-id=1-3&t=w2sb3NsiMAmmfILO-1), alvast een begin gemaakt met bouwen, onder andere de installatie en connectie met directus om data uit de api op te halen. Bekijk hier de commits van [Dinsdag 10 Sept / Commits](https://github.com/Jason2426/profile-card-s13/commits/main/)
+Overleg gehad met groepje over welk design we graag wilden gaan bouwen en mijn eigen design erna nog geperfectioneerd omdat die was gekozen. Daarnaast heb ik ideeen opgedaan voor mijn visitekaartje en uiteindelijk wat uitwerkingen gemaakt in [Figma / Visitekaart on Mobile](https://www.figma.com/design/rv8U6EdTpcgnA1ZgzjwPHC/Portfolio-%26-Profile-Card-%2F-Design?node-id=1-3&t=w2sb3NsiMAmmfILO-1), alvast een begin gemaakt met bouwen, onder andere de installatie en connectie met directus om data uit de api op te halen en nog veel meer. Bekijk hier de commits van [Dinsdag 10 Sept / Commits](https://github.com/Jason2426/profile-card-s13/commits/main/).
 
 
 
