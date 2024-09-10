@@ -49,15 +49,21 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 - [Brancovanbeek - issue](https://github.com/Brancovanbeek/your-tribe-profile-card/issues/7)
 - [Lutrian-1 issue](https://github.com/Lutrian1/your-tribe-profile-card---Luuk/issues/6)
 
+3 Dingen die ik vandaag heb geleerd : 
+
 ## [Week 2]()
 
 ### Maandag 
 
 Workshop Kill Your Darlings, samen met team gebrainstormt en ideeen opgedaan in [Figma / Brainstorm moodboard](https://www.figma.com/design/krL4Tci4DLbloyYjIktS03/Team-3?node-id=16-37&t=1BVNak9CIitpHdsq-1) hebben we allemaal voorbeelden verzameld. Daarna hebben we individueel allemaal een idee geschetst en het uitgewerkt in [Figma / Squadpage design](https://www.figma.com/design/NjGdu6bdTxQOX81zKFobvL/Squadpage-%2F-Team-3?node-id=0-3&t=5SLsGx3XBIRhBGdd-1). 
 
+3 Dingen die ik vandaag heb geleerd : 
+
 ### Dinsdag 
 
 Overleg gehad met groepje over welk design we graag wilden gaan bouwen en mijn eigen design erna nog geperfectioneerd omdat die was gekozen. Daarnaast heb ik ideeen opgedaan voor mijn visitekaartje en uiteindelijk wat uitwerkingen gemaakt in [Figma / Visitekaart on Mobile](https://www.figma.com/design/rv8U6EdTpcgnA1ZgzjwPHC/Portfolio-%26-Profile-Card-%2F-Design?node-id=1-3&t=w2sb3NsiMAmmfILO-1), alvast een begin gemaakt met bouwen, onder andere de installatie en connectie met directus om data uit de api op te halen en nog veel meer. Bekijk hier de commits van [Dinsdag 10 Sept / Commits](https://github.com/Jason2426/profile-card-s13/commits/main/).
+
+3 Dingen die ik vandaag heb geleerd : 
 
 
 
