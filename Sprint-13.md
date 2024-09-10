@@ -50,6 +50,9 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 - [Lutrian-1 issue](https://github.com/Lutrian1/your-tribe-profile-card---Luuk/issues/6)
 
 3 Dingen die ik vandaag heb geleerd : 
+- Een creatief process om een portfolio te maken en o.a. inspiratie op te doen (van Charley).
+- Feedback geven aan beginnende developers waar ze zelf aan kunnen werken zonder hulp.
+- 
 
 ## [Week 2]()
 
