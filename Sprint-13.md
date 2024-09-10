@@ -58,6 +58,9 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 Workshop Kill Your Darlings, samen met team gebrainstormt en ideeen opgedaan in [Figma / Brainstorm moodboard](https://www.figma.com/design/krL4Tci4DLbloyYjIktS03/Team-3?node-id=16-37&t=1BVNak9CIitpHdsq-1) hebben we allemaal voorbeelden verzameld. Daarna hebben we individueel allemaal een idee geschetst en het uitgewerkt in [Figma / Squadpage design](https://www.figma.com/design/NjGdu6bdTxQOX81zKFobvL/Squadpage-%2F-Team-3?node-id=0-3&t=5SLsGx3XBIRhBGdd-1). 
 
 3 Dingen die ik vandaag heb geleerd : 
+-
+-
+-
 
 ### Dinsdag 
 
@@ -65,6 +68,8 @@ Overleg gehad met groepje over welk design we graag wilden gaan bouwen en mijn e
 
 3 Dingen die ik vandaag heb geleerd : 
 
-
+- Hoe masonry layouts werken [MDN - Masonry layout explained](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout)
+- 
+-
 
 ## [Week 3]()
