@@ -61,9 +61,9 @@ Zie hieronder de issues die ik heb geschreven voor de eerstejaars op hun HTML :
 Workshop Kill Your Darlings, samen met team gebrainstormt en ideeen opgedaan in [Figma / Brainstorm moodboard](https://www.figma.com/design/krL4Tci4DLbloyYjIktS03/Team-3?node-id=16-37&t=1BVNak9CIitpHdsq-1) hebben we allemaal voorbeelden verzameld. Daarna hebben we individueel allemaal een idee geschetst en het uitgewerkt in [Figma / Squadpage design](https://www.figma.com/design/NjGdu6bdTxQOX81zKFobvL/Squadpage-%2F-Team-3?node-id=0-3&t=5SLsGx3XBIRhBGdd-1). 
 
 3 Dingen die ik vandaag heb geleerd : 
--
--
--
+- /
+- / 
+- /
 
 ### Dinsdag 
 
@@ -73,6 +73,18 @@ Overleg gehad met groepje over welk design we graag wilden gaan bouwen en mijn e
 
 - Hoe masonry layouts werken [MDN - Masonry layout explained](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout)
 - 
+-
+
+### Woensdag 
+
+Woensdag heb ik het nieuwe design onderverdeeld in issues en toegewezen wie wat zou gaan bouwen, ook hebben we een aparte branche gemaakt en al ons oude werk daarheen gepusht, de main branch leeg gemaakt zodat we weer vanaf start konden werken. Ik heb ook in de main branch de basis html : sections, divs en comments met op welke plekken bepaalde components moeten komen geschreven zodat iedereen makkelijk te werk kon. 
+
+Aan het einde van de middag ben ik gaan verder bouwen aan mijn profile-card en heb ik die zo goed als af gemaakt op volledige responsiveness en wat details na maar dit zal ik later fixen. Bekijk hier de commits voor mijn profile-card op [11 September / Commits / Profile-card](https://github.com/Jason2426/profile-card-s13/commits/main/?since=2024-09-11&until=2024-09-11). Het enige wat ik dus nog moet gaan doen is mijn eigen data ophalen uit de api, responsiveness verbeteren en wat details afmaken. 
+
+.. bouwen layout 
+
+- Bepaalde branches mergen via github desktop
+-
 -
 
 ## [Week 3]()
