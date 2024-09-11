@@ -84,7 +84,7 @@ Aan het einde van de middag ben ik gaan verder bouwen aan mijn profile-card en h
 .. bouwen layout 
 
 - Bepaalde branches mergen via github desktop
--
+- Complexe grid layouts maken want dit heb ik afgelopen jaar maar 1 of 2 keer op een simpele manier gedaan [Complex Grid Layout Guide 🔗](https://codedamn.com/news/frontend/css-grid-ultimate-guide)
 -
 
 ## [Week 3]()
