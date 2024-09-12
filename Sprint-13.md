@@ -79,12 +79,15 @@ Overleg gehad met groepje over welk design we graag wilden gaan bouwen en mijn e
 
 Woensdag heb ik het nieuwe design onderverdeeld in issues en toegewezen wie wat zou gaan bouwen, ook hebben we een aparte branche gemaakt en al ons oude werk daarheen gepusht, de main branch leeg gemaakt zodat we weer vanaf start konden werken. Ik heb ook in de main branch de basis html : sections, divs en comments met op welke plekken bepaalde components moeten komen geschreven zodat iedereen makkelijk te werk kon. 
 
-Aan het einde van de middag ben ik gaan verder bouwen aan mijn profile-card en heb ik die zo goed als af gemaakt op volledige responsiveness en wat details na maar dit zal ik later fixen. Bekijk hier de commits voor mijn profile-card op [11 September / Commits / Profile-card](https://github.com/Jason2426/profile-card-s13/commits/main/?since=2024-09-11&until=2024-09-11). Het enige wat ik dus nog moet gaan doen is mijn eigen data ophalen uit de api, responsiveness verbeteren en wat details afmaken. 
+Aan het einde van de middag ben ik gaan verder bouwen aan mijn profile-card en heb ik die zo goed als af gemaakt op volledige responsiveness en wat details na maar dit zal ik later fixen. Bekijk hier de commits voor mijn profile-card op [11 Sept / Commits / Profile-card](https://github.com/Jason2426/profile-card-s13/commits/main/?since=2024-09-11&until=2024-09-11). Het enige wat ik dus nog moet gaan doen is mijn eigen data ophalen uit de api, responsiveness verbeteren en wat details afmaken. 
 
 .. bouwen layout 
 
 - Bepaalde branches mergen via github desktop
 - Complexe grid layouts maken want dit heb ik afgelopen jaar maar 1 of 2 keer op een simpele manier gedaan [Complex Grid Layout Guide 🔗](https://codedamn.com/news/frontend/css-grid-ultimate-guide)
 -
+
+### Donderdag 
+[12 Sept / Commits / Layout & Animation](https://github.com/Jason2426/your-tribe-for-life-squad-page/commits/30-iteration-2-bouwen-layout-%2B-animation-first-section/?since=2024-09-12&until=2024-09-12)
 
 ## [Week 3]()
