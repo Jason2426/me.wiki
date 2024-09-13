@@ -97,7 +97,7 @@ Aan het einde van de middag ben ik gaan verder bouwen aan mijn profile-card en h
 ### Vrijdag 
 Visitekaartje fetch data based on iD, Issues ingeschoten voor andere groepjes. En in team van 3 
 
--
+- [Pull Request voorbeeld / ](https://github.com/fdnd-agency/wogo/pull/24)
 -
 -
 
