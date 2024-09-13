@@ -90,4 +90,7 @@ Aan het einde van de middag ben ik gaan verder bouwen aan mijn profile-card en h
 ### Donderdag 
 [12 Sept / Commits / Layout & Animation](https://github.com/Jason2426/your-tribe-for-life-squad-page/commits/30-iteration-2-bouwen-layout-%2B-animation-first-section/?since=2024-09-12&until=2024-09-12)
 
+### Vrijdag 
+Visitekaartje fetch data based on iD, Issues ingeschoten voor andere groepjes. 
+
 ## [Week 3]()
