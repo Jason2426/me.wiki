@@ -97,7 +97,7 @@ Aan het einde van de middag ben ik gaan verder bouwen aan mijn profile-card en h
 ### Vrijdag 
 Op vrijdag heb ik met een fetch methode mijn eigen data uit de api weten te halen met de hulp van Damian. Ook hebben we feedback gekregen voor onze squadpage van Justus en Suus over hoe we te werk zijn gegaan (o.a indeling projectboard) en dit was over het algemeen erg positief, ze gaven een paar tips : Kijk evt al naar planning poker zodat je issues een betere weight/waarde kunt geven en hier in discussie over kan gaan en daarnaast ook om pull requests nog wat uitgebreider te schrijven bijvoorbeeld met userstories en welke tests er zijn uitgevoerd. 
 
-Ik heb ook een paar issues geschreven op profiel kaartjes van klasgenoten waaronder, Lemuel, Yassir en Christopher. Die kun je hier bekijken : 
+Ik heb ook een paar issues geschreven op profiel kaartjes van klasgenoten waaronder, [Lemuel](https://github.com/lemuelmgsn/your-tribe-for-life-profile-card/issues/created_by/Jason2426), [Yassir](https://github.com/yassirog/your-tribe-for-life-profile-card/issues/created_by/Jason2426) en [Christopher]()
 
 Geleerd vandaag : 
 - Hoe je een complete pull request schrijft [Pull Request voorbeeld / Wogo 2dejaars example ](https://github.com/fdnd-agency/wogo/pull/24)
