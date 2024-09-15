@@ -100,8 +100,16 @@ Op vrijdag heb ik met een fetch methode mijn eigen data uit de api weten te hale
 Ik heb ook een paar issues geschreven op profiel kaartjes van klasgenoten waaronder, [Lemuel](https://github.com/lemuelmgsn/your-tribe-for-life-profile-card/issues/created_by/Jason2426), [Yassir](https://github.com/yassirog/your-tribe-for-life-profile-card/issues/created_by/Jason2426) en [Christopher]()
 
 Geleerd vandaag : 
-- Hoe je een complete pull request schrijft [Pull Request voorbeeld / Wogo 2dejaars example ](https://github.com/fdnd-agency/wogo/pull/24)
+- Hoe je een goede complete pull request schrijft [Pull Request voorbeeld / Wogo 2dejaars example ](https://github.com/fdnd-agency/wogo/pull/24)
 - Planning poker methode [Website - Planning poker](https://planningpokeronline.com/)
+- 
+
+Alle issues die ik heb opgepakt deze week : ?
+-
+-
+-
 -
 
 ## [Week 3]()
+
+### Maandag
