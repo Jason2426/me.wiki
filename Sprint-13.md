@@ -113,6 +113,7 @@ Alle issues die ik heb opgepakt deze week : ?
 ## [Week 3]()
 
 ### Maandag
+Heb ik issues onderverdeeld in kleinere taken met een uitgebreide beschrijving met deze indeling, what this ticket includes (taken), de userstory, image reference (ontwerp), tips & links. Voorbeeld issue : [Squadpage - Issue £47](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79920022)
 
 3 Dingen die ik heb geleerd : 
 - Wat epics zijn en hoe dit gebruikt word om prioriteiten te stellen ook bijvoorbeeld aan de hand van userstories. Voorbeeld winkelwagen bouwen die kun je weer opsplitsen in kleinere taken.
