@@ -113,7 +113,9 @@ Alle issues die ik heb opgepakt deze week : ?
 ## [Week 3]()
 
 ### Maandag
-Heb ik issues onderverdeeld in kleinere taken met een uitgebreide beschrijving met deze indeling, what this ticket includes (taken), de userstory, image reference (ontwerp), tips & links. Voorbeeld issue : [Squadpage - Issue #47](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79920022). Inspiratie opgedaan voor animaties om onze website levendiger te maken [Website animatie ideeen - Issue](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79403587)
+Heb ik issues onderverdeeld in kleinere taken met een uitgebreide beschrijving met deze indeling, what this ticket includes (taken), de userstory, image reference (ontwerp), tips & links. Voorbeeld issue : [Squadpage - Issue #47](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79920022). Inspiratie opgedaan voor animaties om onze website levendiger te maken, dit heb ik uiteindelijk allemaal verzamled in de issue > [Website animatie ideeen - Issue](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79403587)
 
 3 Dingen die ik heb geleerd : 
 - Wat epics zijn en hoe dit gebruikt word om prioriteiten te stellen ook bijvoorbeeld aan de hand van userstories. Voorbeeld winkelwagen bouwen die kun je weer opsplitsen in kleinere taken.
+- Planning poker geleerd en uitgeprobeerd voor issues. 
+- 
