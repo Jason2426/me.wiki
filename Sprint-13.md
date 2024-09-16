@@ -113,3 +113,6 @@ Alle issues die ik heb opgepakt deze week : ?
 ## [Week 3]()
 
 ### Maandag
+
+3 Dingen die ik heb geleerd : 
+- Wat epics zijn en hoe dit gebruikt word om prioriteiten te stellen ook bijvoorbeeld aan de hand van userstories. Voorbeeld winkelwagen bouwen die kun je weer opsplitsen in kleinere taken.
