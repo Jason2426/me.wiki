@@ -113,7 +113,7 @@ Alle issues die ik heb opgepakt deze week : ?
 ## [Week 3]()
 
 ### Maandag
-Heb ik issues onderverdeeld in kleinere taken met een uitgebreide beschrijving met deze indeling, what this ticket includes (taken), de userstory, image reference (ontwerp), tips & links. Voorbeeld issue : [Squadpage - Issue #47](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79920022). Inspiratie opgedaan voor animaties om onze website levendiger te maken, dit heb ik uiteindelijk allemaal verzamled in de issue > [Website animatie ideeen - Issue](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79403587)
+Heb ik issues onderverdeeld in kleinere taken met een uitgebreide beschrijving met deze indeling, what this ticket includes (taken), de userstory, image reference (ontwerp), tips & links. Voorbeeld issue : [Squadpage - Issue #47](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79920022). Inspiratie opgedaan voor animaties om onze website levendiger te maken, dit heb ik uiteindelijk allemaal verzameld in de issue > [Website animatie ideeen - Issue](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79403587)
 
 3 Dingen die ik heb geleerd : 
 - Wat epics zijn en hoe dit gebruikt word om prioriteiten te stellen ook bijvoorbeeld aan de hand van userstories. Voorbeeld winkelwagen bouwen die kun je weer opsplitsen in kleinere taken.
@@ -121,4 +121,15 @@ Heb ik issues onderverdeeld in kleinere taken met een uitgebreide beschrijving m
 
 ### Dinsdag 
 
-Annelinde geholpen met het bouwen van de layout voor onze tweede section. 
+Annelinde geholpen met het bouwen van de layout voor onze tweede section, met Christopher en Daan mijn verzamelde [animatie ideeen](https://github.com/users/Jason2426/projects/8?pane=issue&itemId=79403587) besproken maar helaas niet werkend kunnen maken maar wel [geprobeerd](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=80049054). 
+
+- CSS scroll driven animations 
+- Uitgebreide issues schrijven met extra info 
+-
+
+### Woensdag
+
+Heb ik bepaalde files in onze repo verwijderd door een aparte branch te maken en een pull request te doen, een [toggle functie](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=80208532) geprobeerd te bouwen zodat we eventueel met een animatie een andere grid layout konden laten zien. Ook heb ik wat designs gemaakt voor mijn i love web / portfolio website 
+![image](https://github.com/user-attachments/assets/e5291a2a-8b92-4d66-b16e-600c9bb703dc). 
+
+### Donderdag 
