@@ -118,4 +118,7 @@ Heb ik issues onderverdeeld in kleinere taken met een uitgebreide beschrijving m
 3 Dingen die ik heb geleerd : 
 - Wat epics zijn en hoe dit gebruikt word om prioriteiten te stellen ook bijvoorbeeld aan de hand van userstories. Voorbeeld winkelwagen bouwen die kun je weer opsplitsen in kleinere taken.
 - Planning poker geleerd en uitgeprobeerd voor issues. 
-- 
+
+### Dinsdag 
+
+Annelinde geholpen met het bouwen van de layout voor onze tweede section. 
