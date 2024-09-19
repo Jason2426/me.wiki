@@ -1,6 +1,6 @@
 # Niveaumatrix 📗 
 
-## [Niveaumatrix / Semester 3](https://github.com/Jason2426/fdnd-journal/wiki/Niveaumatrix)
+## [Niveaumatrix / Semester 3](https://github.com/Jason2426/fdnd-journal/wiki/Niveaumatrix%E2%80%90Semester3)
 
 ## [Niveaumatrix / Semester 4 (Eindniveau)]()
 
