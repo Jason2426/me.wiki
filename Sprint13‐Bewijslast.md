@@ -9,7 +9,7 @@ Aan het begin van de sprint hebben we in groepsverband het Miro/Teamcanvas bord 
 /
 
 ### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
-
+Een voorbeeld van hoe ik mijn layout heb getest in een pull request [PR-37](https://github.com/Jason2426/your-tribe-for-life-squad-page/pull/37).
 
 ***
 
