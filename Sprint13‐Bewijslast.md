@@ -55,10 +55,10 @@ Visitekaartje het gebruik van diverse technieken, ophalen van alleen mijn eigen 
 # 5. Lerend vermogen
 
 ### 3.5.1 Volgt aangeboden internationale ontwikkelingen in het vakgebied en maakt onder begeleiding keuzes over eigen ontwikkeling.
-
+CSS Weekly, / 
 
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
-
+/
 
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
 TeamCanvas bord, issues verdeeld op basis van het vermogen van teamgenoten. 
