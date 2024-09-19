@@ -33,16 +33,22 @@ Voor dit project waren er verschillende niveau's in het team, degene met meer ke
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
 
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team
+In de eerste week van het project hebben we na de analyseerfase en ontwerpfase even de voortgang besproken en overlegd hoe we het design wilde onderverdelen in taken en die te geven aan een bepaald teamgenoot - [Taken verdeeld](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=78404824). Hetzelfde hebben we gedaan in de tweede week bij het nieuwe design. Tussendoor hebben we ook besproken hoe ver we waren en bepaalde dingen geprioriteerd na de **workshop prioriteren** van Justus. 
 
 ***
 
 # 4. Probleemoplossend vermogen
 
 ### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.
+/
 
 ### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
+/
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
+We hebben dit project natuurlijk gewerkt met Svelte.kit in combinatie met directus en we hebben uit kunnen zoeken hoe we data moesten ophalen vanuit een API. Daarnaast hebben we ook bepaalde svelte.kit technieken en principes gebruikt onder andere het gebruik van components en bepaalde imports voor functies.
+
+Visitekaartje het gebruik van diverse technieken, ophalen van alleen mijn eigen data uit de api gebaseerd op id, componenten en 
 
 ***
 
