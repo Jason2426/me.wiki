@@ -6,7 +6,7 @@ De FDND Niveaumatrix begrijpen en passende bewijslast er uiteindelijk voor oplev
 Aan het begin van de sprint hebben we in groepsverband het Miro/Teamcanvas bord ingevuld en daarnaast heb ik het projectboard ingericht in overleg met mijn teamgenoten die ook tips gaven voor bijvoorbeeld bepaalde labels. In de tweede week van het project heb ik een nieuwe/uitgebreide manier gehanteerd voor het schrijven van issues en de rest was hier ook mee eens. 
 
 ### 3.1.2 Combineert en onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
-/
+Workshop kill your darlings, workshop prioriteren?
 
 ### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 Een voorbeeld van hoe ik mijn layout heb getest in een pull request [PR-37](https://github.com/Jason2426/your-tribe-for-life-squad-page/pull/37).
@@ -56,6 +56,9 @@ Visitekaartje het gebruik van diverse technieken, ophalen van alleen mijn eigen 
 
 ### 3.5.1 Volgt aangeboden internationale ontwikkelingen in het vakgebied en maakt onder begeleiding keuzes over eigen ontwikkeling.
 
+
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
 
+
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
+TeamCanvas bord, issues verdeeld op basis van het vermogen van teamgenoten. 
