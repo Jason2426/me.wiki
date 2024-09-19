@@ -2,48 +2,48 @@ De FDND Niveaumatrix begrijpen en passende bewijslast er uiteindelijk voor oplev
 
 # 1. Methodisch handelen 
 
-### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
+### 4.1.1 Richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
 
-### 3.1.2 Combineert en onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+### 4.1.2 Combineert principes, standaarden, best-practices en conventies op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
 
-### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+### 4.1.3 Bewaakt belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 
 ***
 
 # 2. Samenwerken
 
-### 3.2.1 Organiseert samenwerking en signaleert verbeterpunten op gebied van efficiëntie en effectiviteit.
+### 4.2.1 Organiseert samenwerking, reflecteert op efficiëntie en effectiviteit en stuurt bij waar nodig.
 
-### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
+### 4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
 
-### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
+### 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
 
 ***
 
 # 3. Communiceren 
 
-### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
+### 4.3.1 Betrekt gesprekspartners, luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
 
-### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
+### 4.3.2 Presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 
-### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team
+### 4.3.3 Documenteert op professionele wijze en bespreekt voortgang met belanghebbenden.
 
 ***
 
 # 4. Probleemoplossend vermogen
 
-### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.
+### 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
 
-### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
+### 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 
-### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
+### 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 
 ***
 
 # 5. Lerend vermogen
 
-### 3.5.1 Volgt aangeboden internationale ontwikkelingen in het vakgebied en maakt onder begeleiding keuzes over eigen ontwikkeling.
+### 4.5.1 Blijft op de hoogte van internationale ontwikkelingen in het vakgebied, omarmt verandering en maakt zelfstandig keuzes over eigen ontwikkeling.
 
-### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
+### 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 
-### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
+### 4.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
