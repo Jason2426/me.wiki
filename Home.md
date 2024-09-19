@@ -1,8 +1,8 @@
-# [Sprint 13 recap ⏪](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13)
+# [Sprint 13 / Logboek](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13)
 
-# [Sprint 14 recap ⏪]()
+# [Sprint 14 / Logboek]()
 
-# [Sprint 15 recap ⏪]()
+# [Sprint 15 / Logboek]()
 
-# [Sprint 16 recap ⏪]()
+# [Sprint 16 / Logboek]()
 
