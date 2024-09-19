@@ -3,10 +3,13 @@ De FDND Niveaumatrix begrijpen en passende bewijslast er uiteindelijk voor oplev
 # 1. Methodisch handelen 
 
 ### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
+Aan het begin van de sprint hebben we in groepsverband het Miro/Teamcanvas bord ingevuld en daarnaast heb ik het projectboard ingericht in overleg met mijn teamgenoten die ook tips gaven voor bijvoorbeeld bepaalde labels. In de tweede week van het project heb ik een nieuwe/uitgebreide manier gehanteerd voor het schrijven van issues en de rest was hier ook mee eens. 
 
 ### 3.1.2 Combineert en onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+/
 
 ### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+
 
 ***
 
