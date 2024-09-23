@@ -133,3 +133,9 @@ Heb ik bepaalde files in onze repo verwijderd door een aparte branch te maken en
 ![image](https://github.com/user-attachments/assets/e5291a2a-8b92-4d66-b16e-600c9bb703dc). 
 
 ### Donderdag 
+
+/// 
+
+### Vrijdag 
+
+...
