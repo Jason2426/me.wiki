@@ -139,3 +139,8 @@ Heb ik bepaalde files in onze repo verwijderd door een aparte branch te maken en
 ### Vrijdag 
 
 ...
+
+# Reflectie Sprint 
+
+### Heb ik mijn persoonlijke doelen gehaald? 
+
