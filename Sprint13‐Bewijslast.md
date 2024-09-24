@@ -28,8 +28,6 @@ Voor dit project waren er verschillende niveau's in het team, degene met meer ke
 
 # 3. Communiceren 
 
-### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
-
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
 
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team
@@ -38,12 +36,6 @@ In de eerste week van het project hebben we na de analyseerfase en ontwerpfase e
 ***
 
 # 4. Probleemoplossend vermogen
-
-### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.
-/
-
-### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
-/
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
 We hebben dit project natuurlijk gewerkt met Svelte.kit in combinatie met directus en we hebben uit kunnen zoeken hoe we data moesten ophalen vanuit een API. Daarnaast hebben we ook bepaalde svelte.kit technieken en principes gebruikt onder andere het gebruik van components en bepaalde imports voor functies.
