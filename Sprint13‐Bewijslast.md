@@ -22,7 +22,7 @@ Een voorbeeld van hoe ik mijn layout heb getest in een pull request [PR-37](http
 /
 
 ### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
-Voor dit project waren er verschillende niveau's in het team, degene met meer kennis over svelte onder andere Daan en ik hebben geprobeerd bepaalde principes en technieken uit te leggen bijvoorbeeld het gebruik van components. Daarnaast heb ik geprobeerd om issues te verdelen aan de hand van iedereens niveau, belangen en persoonlijke doelen. 
+Voor dit project waren er verschillende niveau's in het team, degene met meer kennis over svelte onder andere Daan en ik hebben geprobeerd bepaalde principes en technieken uit te leggen bijvoorbeeld het gebruik van components. Daarnaast heb ik geprobeerd om issues te verdelen aan de hand van iedereens niveau, belangen, persoonlijke doelen en gekeken naar de strengths en weaknesses van iedereen op het projectboard. 
 
 ***
 
