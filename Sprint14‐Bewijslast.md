@@ -3,3 +3,20 @@
 - 3.2.2
 - 3.3.1 & 3.3.2
 - 3.4.1 & 3.4.2
+
+***
+
+### 3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+
+### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
+
+### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
+Briefing/Debriefing, Sprint review specifieke feedback of check-ins
+
+### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
+
+### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.
+Debriefing, sprint review en oplevering,
+
+### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
+Data model schetsen voor en uitleggen aan teamgeoten, breakdownschetsen, ideeschetsen. 
