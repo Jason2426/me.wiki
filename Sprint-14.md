@@ -2,9 +2,9 @@
 
 # [Leervragen](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13#leervragen-)
 > 3 Leervragen (Persoonlijke doelen) voor de sprint 
-- 
-- 
--
+- Meer veelgebruikte svelte.kit technieken kunnen toepassen 
+- Uitgebreide en professionele pull requests schrijven 
+- Pull requests kritischer reviewen en constructieve feedback leveren op complexe code. 
 
 ***
 
