@@ -15,7 +15,8 @@ Het schrijven van goede pull requests, merges, deadlines behalen bijvoorbeeld. V
 ### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
 Briefing/Debriefing, Sprint review specifieke feedback of check-ins
 
-### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
+### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden. ✅ 
+Workshop design critique ✅  
 
 ### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.
 Debriefing, sprint review en oplevering,
