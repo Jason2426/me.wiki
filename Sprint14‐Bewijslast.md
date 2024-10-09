@@ -6,7 +6,7 @@
 
 ***
 
-### 3.1.2 Combineert en onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+### 3.1.2 Combineert en onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren. ✅ 
 Code conventies, best practices op het gebied van front-end documenteren. 
 
 ### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
