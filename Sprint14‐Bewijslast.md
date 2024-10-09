@@ -1,6 +1,6 @@
 ## Missed last sprint ❌, focus on this sprint ✅  
 - 3.1.2 ✅ 
-- 3.2.2
+- 3.2.2 ✅ 
 - 3.3.1 & 3.3.2 ✅ 
 - 3.4.1 & 3.4.2
 
@@ -10,7 +10,7 @@
 Code conventies, best practices op het gebied van front-end documenteren. 
 
 ### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
-Het schrijven van goede pull requests, merges, deadlines behalen bijvoorbeeld. Voortgang bespreken met opdrachtgever en meer. 
+Het schrijven van goede pull requests, merges, deadlines behalen bijvoorbeeld. Voortgang bespreken met opdrachtgever en meer. ✅ 
 
 ### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
 Briefing/Debriefing, Sprint review specifieke feedback of check-ins
