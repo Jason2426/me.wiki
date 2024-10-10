@@ -1,7 +1,7 @@
 ## Missed last sprint ❌, focus on this sprint ✅  
 - 3.1.2 ✅ 
 - 3.2.2 ✅ 
-- 3.3.1 & 3.3.2 ✅ 
+- 3.3.1 ✅  & 3.3.2 ✅ 
 - 3.4.1 & 3.4.2
 
 ***
@@ -13,7 +13,7 @@ Code conventies, best practices op het gebied van front-end documenteren.
 Het schrijven van goede pull requests, merges, deadlines behalen bijvoorbeeld. Voortgang bespreken met opdrachtgever en meer. ✅ 
 
 ### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
-Briefing/Debriefing, Sprint review specifieke feedback of check-ins
+Briefing/Debriefing, Sprint review specifieke feedback of check-ins ✅ 
 
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden. ✅ 
 Workshop design critique ✅  
