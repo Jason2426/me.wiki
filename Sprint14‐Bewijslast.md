@@ -33,12 +33,14 @@ Data model schetsen, uitwerking in FigJam en uitleggen aan teamgeoten, breakdown
 
 ## Al 100% zeker over 
 
-- 3.1.1, 3.1.2, 3.1.3 (sprint15 +)
+- 3.1.1 en 3.1.2,
 - 3.2.1, 3.2.2, 3.2.3 
 - 3.3.1, 3.3.2, 3.3.3
-- 3.4.1, 3.4.2 (sprint 15 +), 3.4.3
-- 3.5.1, 3.5.2 (sprint 15 +), 3.5.3
+- 3.4.1 en 3.4.3
+- 3.5.1 en 3.5.3
 
-## Moet nog aanpassingen aan gedaan worden
+## Moet nog betere bewijslast voor worden ingeleverd
 
--
+-  3.1.3 (sprint15 +),
+- 3.4.2 (sprint 15 +),
+- 3.5.2 (sprint 15 +)
