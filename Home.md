@@ -1,10 +1,11 @@
-# Logbooks 📘 
+# Gedragscriteria bewijslast 
 
-## [Sprint 13 / Logboek 📚](https://github.com/Jason2426/fdnd-journal/wiki/Sprint-13)
+# Bronnen
+Handige artikelen, links en dus bronnen voor meer informatie over een bepaald onderwerp. 
 
-## [Sprint 14 / Logboek 📚]()
+- ### [Animatie]()
 
-## [Sprint 15 / Logboek 📚]()
+- ### [Toegankelijkheid]()
 
-## [Sprint 16 / Logboek 📚]()
+- ### Blogs met meerdere onderwerpen.
 
