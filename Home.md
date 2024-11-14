@@ -1,5 +1,7 @@
-# Gedragscriteria bewijslast 
+# [Gedragscriteria bewijslast]()
 > Bewijslast voor gedragscriteria semester 3 en 4. 
 
-# Bronnen
+# [Bronnenlijst 📚](https://github.com/Jason2426/me/wiki/Bronnenlijst)
 > Handige artikelen, links en dus bronnen voor meer informatie of inspiratie over een bepaald onderwerp. 
+
+# []()
