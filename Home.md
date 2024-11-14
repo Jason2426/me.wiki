@@ -7,5 +7,5 @@ Handige artikelen, links en dus bronnen voor meer informatie over een bepaald on
 
 - ### [Toegankelijkheid]()
 
-- ### Blogs met meerdere onderwerpen.
+- ### [Blogs van developers]()
 
