@@ -4,7 +4,11 @@ Passende bewijslast bij gedragscriteria
 
 ### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
 
+Projectboard opnieuw ingericht voor de sprint met nieuwe labels en een schone werkruimte georganiseerd voor de overzichtelijkheid, daarnaast ook onze afspraken van vorig keer bekeken en aangevuld.
+
 ### 3.1.2 Combineert en onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+
+Nieuwe afspraken gemaakt over bijvoorbeeld het gebruik van Svelte 5 en over bijvoorbeeld de manier van documenteren. De oude afspraken dus verbeterd
 
 ### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 
