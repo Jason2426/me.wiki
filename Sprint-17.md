@@ -50,4 +50,6 @@ Nieuwe afspraken gemaakt over bijvoorbeeld het gebruik van Svelte 5 en over bijv
 
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
 
+Tijdens een code review gaf ik een voorbeeld : lawsofux.com aan een medestudent die Koop erg interessant vond. Hij vroeg me daarna hoe ik dit gebruik voor het ontwerpen waarna ik hem dat had uitgelegd en aangaf dat het evt ook handig zou zijn voor 2de jaars. Hij heeft hiervan een deeltaak gemaakt mede door mijn kennis ig ?
+
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
