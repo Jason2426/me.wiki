@@ -29,6 +29,7 @@ Nieuwe afspraken gemaakt over bijvoorbeeld het gebruik van Svelte 5 en over bijv
 ### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
 
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
+Het presenteren van coding spikes met medestudenten en de opdrachtgever. 
 
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team
 
