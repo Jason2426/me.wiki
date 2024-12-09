@@ -10,7 +10,7 @@ Projectboard opnieuw ingericht voor de sprint met nieuwe labels en een schone we
 
 Nieuwe afspraken gemaakt over bijvoorbeeld het gebruik van Svelte 5 en over bijvoorbeeld de manier van documenteren. De oude afspraken dus verbeterd
 
-### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten. ✅ 
 
 ***
 
