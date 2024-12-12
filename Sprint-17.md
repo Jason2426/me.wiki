@@ -42,6 +42,7 @@ Het presenteren van coding spikes met medestudenten en de opdrachtgever.
 ### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
+Spr18
 
 ***
 
@@ -54,3 +55,5 @@ Het presenteren van coding spikes met medestudenten en de opdrachtgever.
 Tijdens een code review gaf ik een voorbeeld : lawsofux.com aan een medestudent die Koop erg interessant vond. Hij vroeg me daarna hoe ik dit gebruik voor het ontwerpen waarna ik hem dat had uitgelegd en aangaf dat het evt ook handig zou zijn voor 2de jaars. Hij heeft hiervan een deeltaak gemaakt mede door mijn kennis ig ?
 
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
+
+Het invullen van het TeamCanvas nogmaals waaronder eigen strengths & weaknesses, daarnaast ook de kampvuursessie waarin we samenwerking hebben besproken en dit eigenlijk heel goed gaat. ???
